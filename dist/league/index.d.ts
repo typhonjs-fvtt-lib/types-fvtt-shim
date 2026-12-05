@@ -15,7 +15,7 @@
  * choose the appropriate shim based on the types of your choice.
  *
  * ```jsonc
- * // Example `tsconfig.json` & `@7h3laughingman/pf2e-types`
+ * // Example `tsconfig.json` & `@league-of-foundry-developers/foundry-vtt-types`
  * {
  *   "compilerOptions": {
  *     "module": "ESNext",
@@ -23,8 +23,8 @@
  *     "target": "ES2022",
  *
  *     "types": [
- *       "@7h3laughingman/pf2e-types",
- *       "@typhonjs-fvtt/runtime/types/fvtt-shim/pf2e"
+ *       "@league-of-foundry-developers/foundry-vtt-types",
+ *       "@typhonjs-fvtt/runtime/types/fvtt-shim/league"
  *     ],
  *
  *     "isolatedModules": true,
@@ -42,7 +42,7 @@
  * ```
  *
  * ```jsonc
- * // Example `jsconfig.json` for VSCode & `@7h3laughingman/foundry-types`
+ * // Example `jsconfig.json` for VSCode & `@league-of-foundry-developers/foundry-vtt-types`
  * {
  *   "compilerOptions" : {
  *     "checkJs": true,
@@ -52,8 +52,8 @@
  *     "target": "ES2022",
  *
  *     "types": [
- *       "@7h3laughingman/foundry-types",
- *       "@typhonjs-fvtt/runtime/types/fvtt-shim/pf2e"
+ *       "@league-of-foundry-developers/foundry-vtt-types",
+ *       "@typhonjs-fvtt/runtime/types/fvtt-shim/league"
  *     ]
  *   },
  *   "exclude": ["dist", "node_modules"],
