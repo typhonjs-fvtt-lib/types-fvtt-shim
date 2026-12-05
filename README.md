@@ -1,8 +1,8 @@
 # types-fvtt-shim
-DO NOT USE / INSTALL / Foundry VTT v13+ / Last Update: 8/11/25
+DO NOT USE / INSTALL / Foundry VTT v14+ / Last Update: 12/04/26
 
-Several useful TypeScript type guards are available for the Foundry document model:
-- `#runtime/types/fvtt-shim/guard`
+Several useful TypeScript type guards / predicates are available for the Foundry document model:
+- `#runtime/types/fvtt-shim/predicate`
 
 The remaining sub-path exports are utility packages included in TRL via:
 - `@typhonjs-fvtt/runtime/types/fvtt-shim/league`
@@ -17,12 +17,14 @@ The TRL API docs treat these symbols as external links to the official Foundry V
 docs as well.
 
 The following sets of Foundry types are known to work:
-- [League's Community Types](https://github.com/League-of-Foundry-Developers/foundry-vtt-types) (detailed / often behind or broken)
-- [foundry-pf2e](https://github.com/7H3LaughingMan/foundry-pf2e) (more stable / less specificity)
+- [@league-of-foundry-developers/foundry-vtt-types](https://www.npmjs.com/package/@league-of-foundry-developers/foundry-vtt-types) (detailed / often behind or broken)
+
+- [@7h3laughingman/foundry-types](https://www.npmjs.com/package/@7h3laughingman/foundry-types) (more stable / less specificity)
+- [@7h3laughingman/pf2e-types](https://www.npmjs.com/package/@7h3laughingman/pf2e-types)
 
 Please see the starter template repos for complete examples:
-- [Coming Soon!] [template-svelte-ts-league (League's Community Types)](https://github.com/typhonjs-fvtt-demo/template-svelte-ts),
-- [template-svelte-ts-pf2e (PF2E Types)](https://github.com/typhonjs-fvtt-demo/template-svelte-ts),
+- [template-svelte-ts-league (League's Community Types)](https://github.com/typhonjs-fvtt-demo/template-svelte-ts-league),
+- [template-svelte-ts-pf2e (PF2E Types)](https://github.com/typhonjs-fvtt-demo/template-svelte-ts-pf2e),
 
 
 If you are using TypeScript with TRL for Foundry 3rd party development all you have to do is add in `tsconfig.json`:
@@ -44,7 +46,7 @@ If you are using TypeScript with TRL for Foundry 3rd party development all you h
 {
   "compilerOptions": {
     "types": [
-      "foundry-pf2e/foundry",                       // PF2E Types.
+      "@7h3laughingman/pf2e-types",                 // PF2E Types.
       "@typhonjs-fvtt/runtime/types/fvtt-shim/pf2e" // The TRL FVTT API shim.
     ]
   }

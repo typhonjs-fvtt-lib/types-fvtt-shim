@@ -1,18 +1,8 @@
 import './common';
 
-import { GamePF2e } from 'foundry-pf2e';
+import type { MakeOptional }  from '@typhonjs-svelte/runtime-base/util/types';
 
-/**
- * Re-exports global Foundry VTT types under a namespace shim to disambiguate global Foundry types referenced in TRL.
- *
- * @hidden
- *
- * @packageDocumentation
- */
 declare global {
-   /**
-    * @hidden
-    */
    namespace fvtt
    {
       export {
@@ -20,14 +10,22 @@ declare global {
          FVTTApplicationOptions as ApplicationOptions,
          FVTTClientDocument as ClientDocument,
          FVTTCompendiumCollection as CompendiumCollection,
+         FVTTCustomFormGroup as CustomFormGroup,
+         FVTTCustomFormInput as CustomFormInput,
          FontFamilyDefinition,
-         GamePF2e as Game,
+         FVTTGame as Game,
          FVTTApplicationHeaderButton as ApplicationHeaderButton,
+         FVTTDataField as DataField,
          FVTTDataModel as DataModel,
+         FVTTDataModelValidationError as DataModelValidationError,
+         FVTTDataModelValidationFailure as DataModelValidationFailure,
          FVTTDocument as Document,
          FVTTDocumentConstructor as DocumentConstructor,
          FVTTDocumentCollection as DocumentCollection,
          FVTTEmbeddedCollection as EmbeddedCollection,
+         FVTTFilePicker as FilePicker,
+         FVTTFormGroupConfig as FormGroupConfig,
+         FVTTFormInputConfig as FormInputConfig,
          EnrichmentOptions,
          FavoriteFolder,
       };
@@ -41,11 +39,30 @@ type FVTTApplicationOptions = foundry.appv1.api.ApplicationV1Options;
 type FVTTApplicationHeaderButton = foundry.appv1.api.ApplicationV1HeaderButton;
 type FVTTClientDocument = foundry.documents.abstract.ClientDocument;
 type FVTTCompendiumCollection = foundry.documents.collections.CompendiumCollection;
+type FVTTCustomFormGroup = foundry.applications.fields.CustomFormGroup;
+type FVTTCustomFormInput = foundry.applications.fields.CustomFormInput;
+type FVTTDataField = foundry.data.fields.DataField;
 type FVTTDataModel = foundry.abstract.DataModel;
+type FVTTDataModelValidationError = foundry.data.validation.DataModelValidationError;
+type FVTTDataModelValidationFailure = foundry.data.validation.DataModelValidationFailure;
 type FVTTDocument = foundry.abstract.Document;
 type FVTTDocumentConstructor = DocumentConstructorOf<foundry.abstract.Document>;
 type FVTTDocumentCollection = foundry.documents.abstract.DocumentCollection<any>
 type FVTTEmbeddedCollection = foundry.abstract.EmbeddedCollection<any>;
+type FVTTFilePicker = foundry.applications.apps.FilePicker;
+type FVTTFormGroupConfig = MakeOptional<foundry.data.FormGroupConfig, 'input'>;
+type FVTTFormInputConfig<T> = foundry.data.FormInputConfig<T>;
+
+type FVTTGame = foundry.Game<
+   foundry.documents.Actor<null>,
+   foundry.documents.collections.Actors<foundry.documents.Actor<null>>,
+   foundry.documents.ChatMessage,
+   foundry.documents.Combat,
+   foundry.documents.Item<null>,
+   foundry.documents.Macro,
+   foundry.documents.Scene,
+   foundry.documents.User
+>;
 
 // Note: due to how the PF2E types handle separating the document constructor via `DocumentConstructorOf` when
 // developing against the PF2E types internally it is handy to use this declaration to get full abstract document types.

@@ -9,9 +9,9 @@
     "Michael Leahy <support@typhonjs.io> (https://github.com/typhonrt)"
   ],
   "exports": {
-    "./guard": {
-      "types": "./dist/guard/index.d.ts",
-      "import": "./dist/guard/index.js"
+    "./predicate": {
+      "types": "./dist/predicate/index.d.ts",
+      "import": "./dist/predicate/index.js"
     },
     "./league": {
       "types": "./dist/league/index.d.ts",
@@ -24,13 +24,14 @@
   },
   "sideEffects": true,
   "devDependencies": {
-    "@league-of-foundry-developers/foundry-vtt-types": "^13.346.0-beta.20250811213756",
-    "@rollup/plugin-typescript": "^12.1.4",
-    "@typhonjs-build-test/esm-d-ts": "^0.3.0-next.11",
-    "foundry-pf2e": "github:7H3LaughingMan/foundry-pf2e",
-    "rollup": "^4.46.2",
-    "tslib": "^2.8.1",
-    "typescript": "^5.9.2"
+    "@7h3laughingman/foundry-types": "^14.363.0",
+    "@league-of-foundry-developers/foundry-vtt-types": "^14.370.0-beta.20261107215328",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "@typhonjs-build-test/esm-d-ts": "^0.4.0",
+    "@typhonjs-svelte/runtime-base": "github:typhonjs-svelte/runtime-base#0.3.0-next.4",
+    "rollup": "^4.70.0",
+    "tslib": "^2.9.1",
+    "typescript": "^6.0.3"
   },
   "engines": {
     "node": ">=18"

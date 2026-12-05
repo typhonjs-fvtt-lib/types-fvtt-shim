@@ -1,8 +1,40 @@
 /**
- * Provides TypeScript type guards for several Foundry document model classes and objects.
+ * Provides TypeScript type guards / predicates for several Foundry document model classes and objects.
  *
  * @packageDocumentation
  */
+/**
+ * @param data - A potential Foundry DataField.
+ *
+ * @returns Whether the given object is a Foundry DataField instance.
+ */
+function isDataField(data) {
+    return data !== void 0 && data !== null && data instanceof foundry.data.fields.DataField;
+}
+/**
+ * @param data - A potential Foundry DataModel base class instance.
+ *
+ * @returns Whether the given object is a Foundry DataModel instance.
+ */
+function isDataModel(data) {
+    return data !== void 0 && data !== null && data instanceof foundry.abstract.DataModel;
+}
+/**
+ * @param err - A potential Foundry DataModelValidationError instance.
+ *
+ * @returns Whether the given object is a Foundry DataModelValidationError instance.
+ */
+function isDataModelValidationError(err) {
+    return err !== void 0 && err !== null && err instanceof foundry.data.validation.DataModelValidationError;
+}
+/**
+ * @param err - A potential Foundry DataModelValidationFailure instance.
+ *
+ * @returns Whether the given object is a Foundry DataModelValidationFailure instance.
+ */
+function isDataModelValidationFailure(err) {
+    return err !== void 0 && err !== null && err instanceof foundry.data.validation.DataModelValidationFailure;
+}
 /**
  * @param doc - A potential Foundry document.
  *
@@ -53,5 +85,5 @@ function isFolderClass(doc) {
     return doc !== void 0 && doc !== null && Object.prototype.isPrototypeOf.call(foundry.documents.Folder, doc);
 }
 
-export { isDocument, isDocumentClass, isDocumentCollection, isEmbeddedCollection, isFolder, isFolderClass };
+export { isDataField, isDataModel, isDataModelValidationError, isDataModelValidationFailure, isDocument, isDocumentClass, isDocumentCollection, isEmbeddedCollection, isFolder, isFolderClass };
 //# sourceMappingURL=index.js.map

@@ -1,8 +1,32 @@
 /**
- * Provides TypeScript type guards for several Foundry document model classes and objects.
+ * Provides TypeScript type guards / predicates for several Foundry document model classes and objects.
  *
  * @packageDocumentation
  */
+/**
+ * @param data - A potential Foundry DataField.
+ *
+ * @returns Whether the given object is a Foundry DataField instance.
+ */
+declare function isDataField(data: unknown): data is fvtt.DataField;
+/**
+ * @param data - A potential Foundry DataModel base class instance.
+ *
+ * @returns Whether the given object is a Foundry DataModel instance.
+ */
+declare function isDataModel(data: unknown): data is fvtt.DataModel;
+/**
+ * @param err - A potential Foundry DataModelValidationError instance.
+ *
+ * @returns Whether the given object is a Foundry DataModelValidationError instance.
+ */
+declare function isDataModelValidationError(err: unknown): err is fvtt.DataModelValidationError;
+/**
+ * @param err - A potential Foundry DataModelValidationFailure instance.
+ *
+ * @returns Whether the given object is a Foundry DataModelValidationFailure instance.
+ */
+declare function isDataModelValidationFailure(err: unknown): err is fvtt.DataModelValidationFailure;
 /**
  * @param doc - A potential Foundry document.
  *
@@ -40,4 +64,15 @@ declare function isFolder(doc: unknown): doc is fvtt.Folder;
  */
 declare function isFolderClass(doc: unknown): doc is typeof fvtt.Folder;
 
-export { isDocument, isDocumentClass, isDocumentCollection, isEmbeddedCollection, isFolder, isFolderClass };
+export {
+  isDataField,
+  isDataModel,
+  isDataModelValidationError,
+  isDataModelValidationFailure,
+  isDocument,
+  isDocumentClass,
+  isDocumentCollection,
+  isEmbeddedCollection,
+  isFolder,
+  isFolderClass,
+};

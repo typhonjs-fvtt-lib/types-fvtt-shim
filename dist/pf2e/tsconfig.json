@@ -1,13 +1,12 @@
 {
   "compilerOptions" : {
-    "baseUrl": ".",
     "lib": ["ES2022", "DOM"],
     "module": "ES2022",
     "moduleResolution" : "Bundler",
     "target": "ES2022",
     "strict": true,
     "skipLibCheck": true,
-    "types": ["foundry-pf2e"]
+    "types": ["@7h3laughingman/foundry-types"]
   },
   "include": ["./index.d.ts"]
 }
