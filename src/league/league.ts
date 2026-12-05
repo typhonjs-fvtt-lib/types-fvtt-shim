@@ -2,11 +2,6 @@ import type { MakeOptional }  from '@typhonjs-svelte/runtime-base/util/types';
 
 import './common';
 
-/**
- * Re-exports global Foundry VTT types under a namespace shim to disambiguate global Foundry types referenced in TRL.
- *
- * @packageDocumentation
- */
 declare global {
    namespace fvtt
    {
