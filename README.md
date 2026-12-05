@@ -1,5 +1,5 @@
 # types-fvtt-shim
-DO NOT USE / INSTALL / Foundry VTT v13+ / Last Update: 11/10/25
+DO NOT USE / INSTALL / Foundry VTT v14+ / Last Update: 12/04/26
 
 Several useful TypeScript type guards / predicates are available for the Foundry document model:
 - `#runtime/types/fvtt-shim/predicate`
